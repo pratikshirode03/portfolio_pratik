@@ -25,17 +25,17 @@ function App() {
 
   const projects = [
     {
-      title: '______',
-      description: '______',
-      technologies: ['_', '_', '_', '_'],
-      githubUrl: '#',
-      liveUrl: '#'
+      title: 'Where-IP',
+      description: "A Python-based application that automatically detects a user IP address using the IPify API Integrates with the IPinfo API to fetch detailed location information, including city and state. Designed for seamless automation, requiring no manual input from the user.",
+      technologies: ['HTML', 'CSS', 'JS'],
+      githubUrl: 'https://github.com/pratikshirode03/Where-IP.git',
+      liveUrl: 'https://where-ip.vercel.app/'
     },
     {
-      title: '__',
-      description: '_____.',
-      technologies: ['_', '_', '_', '_'],
-      githubUrl: '#'
+      title: 'GhostCRX',
+      description: 'It is a browser extension scanner that detects malicious or suspicious behavior inside .crx files using static analysis.It analyzes manifest permissions, JavaScript code, and background scripts to flag hidden spyware, trackers, or harmful patterns',
+      technologies: ['HTML', 'CSS', 'JS', 'Python' , 'Flask'],
+      githubUrl: 'https://github.com/pratikshirode03/GhostCRX.git'
     },
     {
       title: '___',
@@ -100,7 +100,7 @@ function App() {
             <a href="#contact" className="btn btn-primary">
               Get In Touch
             </a>
-            <a href="#" className="btn btn-outline">
+            <a href="/pratik_resume.pdf" className="btn btn-outline">
               <Download size={20} />
               Download CV
             </a>
@@ -125,11 +125,11 @@ function App() {
               </p>
               <div className="stats-grid">
                 <div className="stat-card">
-                  <div className="stat-number">50+</div>
+                  <div className="stat-number">35+</div>
                   <div className="stat-label">Security Audits</div>
                 </div>
                 <div className="stat-card">
-                  <div className="stat-number">100%</div>
+                  <div className="stat-number">90%</div>
                   <div className="stat-label">Success Rate</div>
                 </div>
               </div>

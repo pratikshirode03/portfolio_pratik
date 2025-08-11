@@ -18,7 +18,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
 }) => {
   return (
     <div className="project-card">
-      <h3 className="project-title">{title}</h3>
+      <h3 className="projecte">{title}</h3>
       <p className="project-description">{description}</p>
       <div className="tech-tags">
         {technologies.map((tech, index) => (
